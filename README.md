@@ -1,2 +1,1 @@
-# Hola-mundo
-print("hola mundo")
+hola_mundo.py
